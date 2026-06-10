@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="theme-toggle">
+    <button id="themeBtn">🌙</button>
+</div>
+
+<h1 class="gallery-title">✨ Image Gallery ✨</h1>
+
+<div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('cat')">cat</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    
+</div>
+
+<div class="gallery">
+
+    <img src="images/image4.jpg" class="gallery-item nature" onclick="openLightbox(0)">
+    <img src="images/image1.jpg" class="gallery-item cat" onclick="openLightbox(1)">
+    <img src="images/image5.jpg" class="gallery-item nature" onclick="openLightbox(2)">
+    <img src="images/image2.jpg" class="gallery-item cat" onclick="openLightbox(3)">
+    <img src="images/image6.jpg" class="gallery-item nature" onclick="openLightbox(4)">
+    <img src="images/image3.jpg" class="gallery-item cat" onclick="openLightbox(5)">
+
+</div>
+
+<div id="lightbox">
+
+    <span class="close" onclick="closeLightbox()">&times;</span>
+
+    <button class="prev" onclick="prevImage()">❮</button>
+
+    <img id="lightbox-img">
+
+    <button class="next" onclick="nextImage()">❯</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
